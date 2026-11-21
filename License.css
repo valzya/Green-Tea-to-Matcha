@@ -1,0 +1,427 @@
+/*begin-commonstyles library*//*!
+ * froala_editor v4.0.6 (https://www.froala.com/wysiwyg-editor)
+ * Author: Nicepage.css 
+ * Custom Author: Valmedia, LLC | Val Marketing | Sole Proprietor | https://www.valmedia.net
+ * License https://froala.com/wysiwyg-editor/terms/
+ * License Green Tea Wordpess Theme/License.css
+  * License Green Tea Wordpess Theme/License.html
+ * Theme Name: Green Tea to matcha
+ * Description: A customized theme for your tea cafe. The theme name, type of tea and products you sell can be changed after you purchase the theme. 
+ * Copyright 2014-2021 Froala Labs
+ * Copyright 2023-2025 Valmedia, LLC | Val Marketing Sole Proprietor
+ * Tags: green tea, green tea to matcha, matcha, wordpress theme, block theme 
+ * Version Wordpress: 6.7
+ * Version: 1.3
+ * Tested up to: 5.4
+ * Requires PHP: 7.0
+ * License: GNU General Public License v2 or later
+ * License URI: http://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain: twentytwenty
+ * This theme, like WordPress, is licensed under the GPL.
+ Use it to make something cool, have fun, and share what you've learned with others.
+*/
+ .title-tag {
+  u-title:: Green Tea Wordpress Theme;
+}
+
+.u-section-1 .u-sheet-1 {
+  min-height: 773px;
+}
+
+.u-section-1 .u-social-icons-1 {
+  min-height: 16px;
+  width: 237px;
+  min-width: 128px;
+  height: 52px;
+  margin: 0 auto 0 424px;
+}
+
+.u-section-1 .u-icon-1 {
+  height: 100%;
+}
+
+.u-section-1 .u-icon-2 {
+  height: 100%;
+}
+
+.u-section-1 .u-icon-3 {
+  height: 100%;
+}
+
+.u-section-1 .u-text-1 {
+  width: 814px;
+  margin: 15px auto 0;
+}
+
+.u-section-1 .u-text-2 {
+  width: 912px;
+  margin: 8px auto 15px;
+}
+
+.u-section-1 .u-btn-1 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-2 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-3 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-4 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-5 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-6 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-7 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-8 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-9 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-10 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-11 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-12 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-13 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-14 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-15 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-16 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-17 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-18 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-19 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-20 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-21 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-1 .u-btn-22 {
+  background-image: none;
+  padding: 0;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-social-icons-1 {
+    min-width: 184px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-text-1 {
+    width: 720px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: 720px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-text-1 {
+    width: 540px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: 540px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-social-icons-1 {
+    height: 77px;
+    width: 311px;
+    min-width: 128px;
+  }
+
+  .u-section-1 .u-text-1 {
+    width: 340px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: 340px;
+  }
+}.u-section-2 .u-sheet-1 {
+  min-height: 547px;
+}
+
+.u-section-2 .u-form-1 {
+  height: 547px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.u-section-2 .u-form-group-1 {
+  margin-left: 0;
+}
+
+.u-section-2 .u-form-group-2 {
+  margin-left: 0;
+}
+
+.u-section-2 .u-form-group-3 {
+  margin-left: 0;
+}
+
+.u-section-2 .u-form-group-6 {
+  margin-left: 0;
+}
+
+.u-section-2 .u-btn-1 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-2 .u-btn-2 {
+  background-image: none;
+  padding: 9px 172px 11px 171px;
+}
+
+@media (max-width: 575px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 835px;
+  }
+
+  .u-section-2 .u-form-1 {
+    height: 765px;
+  }
+
+  .u-section-2 .u-btn-2 {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}.u-section-3 .u-sheet-1 {
+  min-height: 1457px;
+}
+
+.u-section-3 .u-group-1 {
+  width: 784px;
+  min-height: 844px;
+  background-image: linear-gradient(#adcce9, white);
+  height: auto;
+  margin: 0 165px 0 auto;
+}
+
+.u-section-3 .u-container-layout-1 {
+  padding: 0;
+}
+
+.u-section-3 .u-text-1 {
+  margin: 45px 89px 0 50px;
+}
+
+.u-section-3 .u-text-2 {
+  font-size: 1.5rem;
+  margin: 24px 89px 0;
+}
+
+.u-section-3 .u-text-3 {
+  line-height: 1.8;
+  font-size: 1.25rem;
+  margin: 30px 54px 0;
+}
+
+.u-section-3 .u-text-4 {
+  margin: 20px 54px 0;
+}
+
+.u-section-3 .u-btn-1 {
+  background-image: none;
+  padding: 0;
+}
+
+.u-section-3 .u-btn-2 {
+  background-image: none;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 1rem;
+  border-style: none;
+  font-weight: 700;
+  margin: 20px auto 0;
+  padding: 15px 55px 17px 53px;
+}
+
+.u-section-3 .u-image-1 {
+  width: 356px;
+  height: 328px;
+  margin: 30px auto 0 204px;
+}
+
+.u-section-3 .u-image-2 {
+  width: 942px;
+  height: 562px;
+  margin: 50px -201px 0 auto;
+}
+
+@media (max-width: 1199px) {
+  .u-section-3 .u-group-1 {
+    margin-right: 156px;
+    height: auto;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 1325px;
+  }
+
+  .u-section-3 .u-group-1 {
+    width: 720px;
+    margin-right: 0;
+  }
+
+  .u-section-3 .u-text-1 {
+    margin-right: 57px;
+    margin-left: 18px;
+  }
+
+  .u-section-3 .u-text-2 {
+    margin-left: 57px;
+    margin-right: 57px;
+  }
+
+  .u-section-3 .u-text-3 {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .u-section-3 .u-text-4 {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .u-section-3 .u-image-2 {
+    width: 720px;
+    height: 430px;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 1218px;
+  }
+
+  .u-section-3 .u-group-1 {
+    width: 540px;
+  }
+
+  .u-section-3 .u-text-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-3 .u-text-2 {
+    font-size: 1rem;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .u-section-3 .u-text-3 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .u-section-3 .u-text-4 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .u-section-3 .u-image-1 {
+    margin-left: 184px;
+  }
+
+  .u-section-3 .u-image-2 {
+    width: 540px;
+    height: 323px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 1098px;
+  }
+
+  .u-section-3 .u-group-1 {
+    width: 340px;
+  }
+
+  .u-section-3 .u-image-1 {
+    width: 340px;
+    height: 313px;
+    margin-left: 0;
+  }
+
+  .u-section-3 .u-image-2 {
+    width: 340px;
+    height: 203px;
+  }
+}
